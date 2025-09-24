@@ -1,0 +1,7 @@
+
+Conclusiones del ejercicio PetStore API:
+
+1. Se logró automatizar la creación, consulta, actualización y búsqueda de mascotas usando Karate.
+2. Las entradas se manejaron desde un archivo JSON, lo que facilita la reutilización.
+3. Se validó que los cambios en el estatus y nombre se reflejen correctamente en la API.
+4. El proyecto es reproducible y genera reportes automáticos.
